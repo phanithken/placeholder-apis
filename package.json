@@ -1,0 +1,7 @@
+{
+  "name": "placeholder-apis",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Placeholder API: forwards JSON POST bodies to Telegram (Vercel serverless)",
+  "engines": { "node": ">=18" }
+}
